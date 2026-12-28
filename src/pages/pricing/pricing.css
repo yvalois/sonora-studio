@@ -1,0 +1,24 @@
+.sonora-pricing,.sonora-plans,.sonora-payment { color:#183b3e; }
+.sonora-pricing { padding:clamp(20px,4vw,56px); max-width:1200px; margin:auto; }
+.sonora-pricing header { margin-bottom:30px; max-width:680px; }
+.billing-kicker { color:#00606a; font-size:.75rem; font-weight:800; letter-spacing:.14em; }
+.sonora-pricing h1,.sonora-payment h1 { font-size:clamp(2rem,4vw,3.3rem); line-height:1.08; font-weight:750; margin:8px 0 12px; }
+.sonora-pricing header > p:last-child,.plan-description,.plan-credit,.billing-muted { color:#52696a; line-height:1.5; }
+.sonora-plans { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.sonora-plan { display:flex; flex-direction:column; padding:22px; border:1px solid #d5e2df; border-radius:18px; background:#f6f8f5; }
+.sonora-plan.is-featured { border:2px solid #00606a; padding:21px; box-shadow:0 7px 22px #00606a14; }
+.plan-top { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:18px; }
+.plan-icon { display:grid; place-items:center; width:42px; height:42px; border-radius:12px; background:#dbece8; color:#00606a; }
+.plan-badge { background:#00606a; color:white; border-radius:20px; padding:5px 10px; font-size:.72rem; font-weight:700; }
+.sonora-plan h2 { font-size:1.45rem; font-weight:750; }
+.plan-description { min-height:3em; margin:4px 0 14px; }
+.plan-price { font-size:1.8rem; font-weight:750; letter-spacing:-.04em; }
+.plan-price small { font-size:.7rem; letter-spacing:0; }
+.plan-credit { font-size:.85rem; }
+.sonora-plan ul { border-top:1px solid #d5e2df; margin:16px 0 20px; padding:15px 0 0; list-style:none; flex:1; }
+.sonora-plan li { display:flex; align-items:center; gap:8px; margin:7px 0; font-size:.88rem; }
+.sonora-plan li svg { flex:none; color:#00606a; }
+.plan-select,.billing-button { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:#00606a; color:white; border:1px solid #00606a; border-radius:10px; font-weight:700; padding:11px 15px; text-decoration:none; cursor:pointer; }
+.plan-select:hover,.billing-button:hover { background:#004951; }
+.sonora-plans :focus-visible,.sonora-payment :focus-visible { outline:3px solid #008c99; outline-offset:3px; }
+@media(max-width:760px) { .sonora-plans { grid-template-columns:1fr; } .plan-description { min-height:0; } }

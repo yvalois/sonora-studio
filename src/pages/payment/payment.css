@@ -1,0 +1,19 @@
+.sonora-payment { max-width:1050px; margin:auto; padding:clamp(20px,4vw,56px); color:#183b3e; }
+.billing-back { display:inline-flex; align-items:center; gap:7px; color:#00606a; font-weight:650; margin-bottom:28px; }
+.sonora-payment h1 { font-size:clamp(2rem,4vw,3.3rem); line-height:1.08; font-weight:750; margin:8px 0 20px; }
+.billing-layout { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(250px,1fr); gap:18px; }
+.billing-panel { background:#f6f8f5; border:1px solid #d5e2df; border-radius:18px; padding:clamp(20px,3vw,32px); }
+.billing-panel h2 { font-size:1.35rem; font-weight:750; margin:10px 0; }
+.billing-symbol { display:inline-grid; place-items:center; width:48px; height:48px; border-radius:14px; background:#dbece8; color:#00606a; }
+.billing-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+.billing-secondary { display:inline-flex; align-items:center; justify-content:center; color:#00606a; background:transparent; border:1px solid #88aaa8; border-radius:10px; padding:11px 15px; font-weight:700; cursor:pointer; text-decoration:none; }
+.billing-button:disabled,.billing-secondary:disabled { opacity:.55; cursor:wait; }
+.billing-summary p { display:flex; justify-content:space-between; gap:12px; padding:12px 0; border-bottom:1px solid #d5e2df; }
+.billing-summary strong { text-align:right; }
+.billing-total { font-size:1.05rem; }
+.billing-error { padding:12px; border:1px solid #b35e43; border-radius:10px; margin:12px 0; color:#842d1b; }
+.billing-error button { text-decoration:underline; margin-left:8px; }
+.billing-receipt { max-width:680px; }
+.billing-reference { overflow-wrap:anywhere; }
+.billing-note { display:flex; align-items:center; gap:7px; font-size:.82rem; color:#52696a; margin-top:20px; }
+@media(max-width:700px) { .billing-layout { grid-template-columns:1fr; } .billing-actions > * { flex:1 1 100%; } }

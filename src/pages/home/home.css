@@ -1,0 +1,114 @@
+.sonora-home {
+  --ink: #103f42;
+  max-width: 1510px;
+  margin: auto;
+  padding: clamp(18px, 3vw, 48px);
+  color: var(--ink);
+  container-type: inline-size;
+}
+.home-stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 24px;
+  color: #fffdf5;
+  background: #004349;
+}
+.home-mic {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 64%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 55% 22%;
+  z-index: -2;
+}
+.home-stage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(92deg, #00474d 2%, #00474d 36%, #00474dcc 44%, #00313300 71%);
+}
+.home-copy { padding: clamp(38px, 5.3cqw, 86px); }
+.home-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  font-size: .73rem;
+  text-transform: uppercase;
+  color: #b3eee0;
+}
+.home-copy h1 {
+  margin: 24px 0;
+  font: 400 clamp(40px, 7.25cqw, 94px)/.99 Georgia, serif;
+  letter-spacing: -.057em;
+}
+.home-copy em { color: #bef0da; }
+.home-copy p { max-width: min(370px, 48%); color: #e1efeb; line-height: 1.55; font-size: clamp(15px, 1.7cqw, 18px); }
+.home-actions { display: flex; align-items: center; gap: 12px; margin-top: 30px; }
+.home-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 21px;
+  border-radius: 30px;
+  font-size: .95rem;
+  font-weight: 650;
+  transition: background .2s;
+}
+.home-create { background: #d6f6da; color: #063d3c; }
+.home-create:hover { background: white; }
+.home-prices { border: 1px solid #ffffff87; }
+.home-prices:hover { background: #ffffff1a; }
+.home-guest { margin-top: 15px; font-size: .9rem; color: #dbf3e9; text-decoration: underline; text-underline-offset: 4px; }
+.home-stage :focus-visible { outline-color: white; }
+.home-section { margin-top: clamp(32px, 4.4cqw, 60px); }
+.home-section > h2 {
+  font: 400 clamp(28px, 3.65cqw, 43px)/1.12 Georgia, serif;
+  letter-spacing: -.045em;
+  margin-bottom: 22px;
+}
+.home-section > p { color: #4d6562; margin: -8px 0 22px; }
+.home-samples, .home-steps { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; }
+.home-samples button {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px;
+  text-align: left;
+  background: white;
+  border: 1px solid #d7e2dd;
+  border-radius: 16px;
+}
+.home-samples button:hover { border-color: #16827e; background: #f3fbf6; }
+.home-samples img { width: clamp(50px, 5.4cqw, 72px); aspect-ratio: 1; border-radius: 9px; }
+.home-samples small { display: block; color: #516b6a; margin-top: 2px; }
+.home-samples i { margin-left: auto; border-radius: 50%; padding: 10px; background: #daeee8; color: #005c61; }
+.home-steps { gap: 0; background: #e7f0eb; border-radius: 20px; padding-block: 28px; }
+.home-steps article { padding-inline: clamp(20px,3.2cqw,50px); }
+.home-steps article + article { border-left: 1px solid #c2d8cf; }
+.home-steps svg { color: #007477; margin-bottom: 20px; }
+.home-steps h3 { font-size: 1.1rem; font-weight: 650; letter-spacing: -.025em; }
+.home-steps p { font-size: .95rem; margin-top: 6px; color: #395655; }
+.sonora-home footer { font-size: .83rem; color: #4d6662; text-align: center; margin-top: 36px; }
+@container (max-width: 825px) {
+  .home-samples { grid-template-columns: 1fr; gap: 9px; }
+  .home-samples button { padding: 10px; }
+  .home-steps { grid-template-columns: 1fr; gap: 24px; }
+  .home-steps article + article { border: none; }
+  .home-steps svg { float: left; margin: 4px 16px 40px 0; }
+}
+@container (max-width: 610px) {
+  .home-stage { border-radius: 18px; }
+  .home-mic { width: 100%; height: 64%; object-position: 48% 0; }
+  .home-stage::before { background: linear-gradient(0deg,#004349 0%,#004349 44%,#00434900 76%); }
+  .home-copy { padding: 0 6cqw 26px; padding-top: clamp(186px, 50cqw, 278px); }
+  .home-copy h1 { margin: 12px 0 16px; font-size: 10.6cqw; }
+  .home-copy p { max-width: 95%; }
+  .home-actions { gap: 8px; margin-top: 22px; }
+  .home-actions a { padding: 12px 4cqw; font-size: clamp(13px,4.1cqw,16px); gap: 6px; }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs><linearGradient id="sun" x1="0" x2="0.4" y1="0" y2="1"><stop stop-color="#fb7153"/><stop offset="1" stop-color="#ffd67d"/></linearGradient><linearGradient id="water" x1="0" x2="0.4" y1="0" y2="1"><stop stop-color="#148d8a"/><stop offset="1" stop-color="#073b50"/></linearGradient></defs>
+  <rect width="400" height="400" fill="url(#sun)"/>
+  <circle cx="227" cy="167" r="88" fill="#ffeb9e"/>
+  <path d="M0 184 Q70 124 130 179 T266 202 L400 131 V400 H0" fill="#de5d48"/>
+  <path d="M0 199 Q96 165 172 208 T400 190 V400 H0" fill="#a3414b"/>
+  <path d="M0 212 H400 V400 H0" fill="url(#water)"/>
+  <path d="M182 218 h85" stroke="#ffe197" stroke-width="6" opacity="1.00" stroke-linecap="round"/>
+  <path d="M198 228 h79" stroke="#ffe197" stroke-width="5.6" opacity="0.93" stroke-linecap="round"/>
+  <path d="M191 238 h73" stroke="#ffe197" stroke-width="5.2" opacity="0.85" stroke-linecap="round"/>
+  <path d="M170 248 h67" stroke="#ffe197" stroke-width="4.8" opacity="0.78" stroke-linecap="round"/>
+  <path d="M167 258 h61" stroke="#ffe197" stroke-width="4.4" opacity="0.71" stroke-linecap="round"/>
+  <path d="M186 268 h55" stroke="#ffe197" stroke-width="4" opacity="0.64" stroke-linecap="round"/>
+  <path d="M199 278 h49" stroke="#ffe197" stroke-width="3.5999999999999996" opacity="0.56" stroke-linecap="round"/>
+  <path d="M187 288 h43" stroke="#ffe197" stroke-width="3.1999999999999997" opacity="0.49" stroke-linecap="round"/>
+  <path d="M168 298 h37" stroke="#ffe197" stroke-width="2.8" opacity="0.42" stroke-linecap="round"/>
+  <path d="M169 308 h31" stroke="#ffe197" stroke-width="2.4" opacity="0.34" stroke-linecap="round"/>
+  <path d="M189 318 h25" stroke="#ffe197" stroke-width="2" opacity="0.27" stroke-linecap="round"/>
+  <path d="M0 260 Q50 248 113 300 T282 369 L400 331 V400 H0" fill="#063e48"/>
+  <g fill="none" stroke="#003037" stroke-linecap="round"><path d="M-12 395 Q83 301 75 138" stroke-width="16"/>
+  <path d="M73 139 Q121 97 190 147 Q136 130 90 151 Q146 147 161 204 Q115 163 74 159 Q4 193 -23 245 Q-20 160 53 149 Q6 130 -23 164 Q0 86 64 127 Q6 86 32 41 Q74 63 74 126 Q127 54 174 89 Q110 104 73 139" fill="#003037"/></g>
+</svg>

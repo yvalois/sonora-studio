@@ -1,0 +1,69 @@
+.sonora-create { color: #173d40; }
+.sonora-create .studio-form-heading { margin-bottom: 1rem; }
+.sonora-create .studio-kicker { margin: 0 0 .15rem; }
+.sonora-create .studio-tabs { gap: 1rem; }
+.sonora-form-body { display: grid; gap: 1rem; padding-top: 1rem; }
+.sonora-create .studio-field > span, .sonora-field-heading { font-size: .88rem; font-weight: 650; }
+.sonora-create .studio-field > span, .sonora-field-heading, .sonora-chips { display: flex; align-items: center; gap: .45rem; }
+.sonora-create .studio-field em { font-size: .72rem; color: #617573; font-weight: 400; font-style: normal; }
+.sonora-field-heading { justify-content: space-between; }
+.sonora-field-heading > span:last-child { font-size: .72rem; color: #617573; font-weight: 400; }
+.sonora-create .studio-field textarea, .sonora-create .studio-field select {
+  width: 100%; border: 1px solid #d8e3df; border-radius: .75rem; background: #f7faf8;
+  padding: .7rem .8rem; color: #173d40;
+}
+.sonora-create .studio-field textarea { resize: vertical; min-height: 5rem; }
+.sonora-switch { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .65rem .8rem; border: 1px solid #d8e3df; border-radius: .75rem; background: #f3f8f5; }
+.sonora-switch strong, .sonora-switch small { display: block; }
+.sonora-switch strong { font-size: .88rem; }
+.sonora-switch small, .sonora-hint { font-size: .75rem; color: #526d69; }
+.sonora-switch input { appearance: none; width: 2.5rem; height: 1.4rem; border-radius: 2rem; background: #a7b9b5; position: relative; cursor: pointer; flex: none; }
+.sonora-switch input::after { content: ''; position: absolute; top: .2rem; left: .2rem; width: 1rem; height: 1rem; border-radius: 50%; background: white; transition: transform .15s; }
+.sonora-switch input:checked { background: #00606a; }
+.sonora-switch input:checked::after { transform: translateX(1.1rem); }
+.sonora-chips { flex-wrap: wrap; }
+.sonora-create .studio-chip, .sonora-create .studio-example { display: inline-flex; align-items: center; gap: .25rem; }
+.sonora-create .studio-chip.selected, .sonora-create .studio-primary { background: #00606a; border-color: #00606a; }
+.sonora-create .studio-search { margin: 0; }
+.sonora-create .studio-search input { border: 0; padding: .2rem; }
+.sonora-detail { width: 100%; max-width: 960px; margin: auto; padding: clamp(1rem, 3vw, 2.5rem); }
+.sonora-detail-card { border: 1px solid #d9e4df; border-radius: 1.25rem; background: white; overflow: hidden; }
+.sonora-detail-hero { display: grid; grid-template-columns: minmax(140px, 220px) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2rem); align-items: center; padding: clamp(1rem, 3vw, 2rem); background: linear-gradient(125deg, #e0efe8, #f6f8f5); }
+.sonora-detail-hero img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: .9rem; box-shadow: 0 8px 22px #164c4a26; }
+.sonora-detail-hero h1 { font: 400 clamp(1.8rem, 4vw, 3.2rem)/1.08 Georgia, serif; overflow-wrap: anywhere; margin: .35rem 0 .7rem; }
+.sonora-detail-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-top: 1rem; }
+.sonora-detail-actions a, .sonora-back { display: inline-flex; align-items: center; gap: .4rem; }
+.sonora-detail-body { padding: clamp(1rem, 3vw, 2rem); }
+.sonora-detail-body h2 { font-size: 1.2rem; font-weight: 650; margin: 0 0 .6rem; }
+.sonora-detail-body p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.sonora-meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(115px, 1fr)); gap: .8rem; margin-bottom: 1.4rem; }
+.sonora-meta div { background: #f3f8f5; border-radius: .7rem; padding: .65rem .8rem; overflow-wrap: anywhere; }
+.sonora-meta dt { font-size: .72rem; color: #526d69; }
+.sonora-meta dd { font-size: .9rem; font-weight: 600; }
+@media (max-width: 560px) {
+  .sonora-create .studio-tabs { gap: .75rem; }
+  .sonora-create .studio-tabs button { font-size: .8rem; }
+  .sonora-form-body { gap: .8rem; }
+  .sonora-detail-hero { grid-template-columns: 90px minmax(0, 1fr); gap: .85rem; }
+  .sonora-detail-actions { grid-column: 1 / -1; }
+  .studio-player .studio-volume { display: flex; }
+  .studio-player .studio-volume input { width: 3rem; }
+}
+
+.sonora-wave-bars { display: flex; align-items: center; gap: 2px; overflow: hidden; width: 100%; }
+.sonora-wave-bars i { width: 2px; flex: none; background: white; border-radius: 2px; }
+.sonora-back { margin-bottom: 1rem; color: #00606a; font-weight: 600; font-size: .9rem; }
+.sonora-detail-actions a { color: #00606a; font-size: .9rem; font-weight: 600; }
+.sonora-detail-body .studio-disclaimer { margin-top: 1.25rem; }
+@media (max-width: 767px) {
+  .studio-player .studio-volume { display: flex; gap: .25rem; }
+  .studio-player .studio-volume input { width: 2.7rem; }
+  .studio-player .studio-wave { min-width: 0; }
+  .studio-player .studio-player-track { flex: 1; }
+}
+.sonora-library-column { min-width: 0; display: grid; gap: 1rem; }
+.studio-generator .sonora-library-column .studio-detail { display: block; width: 100%; }
+.sonora-detail-hero > img { grid-row: span 2; }
+@media (max-width: 560px) {
+  .sonora-detail-hero > img { grid-row: auto; }
+}
